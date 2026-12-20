@@ -1,0 +1,524 @@
+
+ Volume in drive C is HD         
+ Volume Serial Number is 5CFA-58D3
+
+Directory of C:\
+
+IO       SYS        40,774 05-31-94   6:22a
+MSDOS    SYS        38,138 05-31-94   6:22a
+DOS          <DIR>         07-26-26  11:06a
+COMMAND  COM        54,645 05-31-94   6:22a
+WINA20   386         9,349 05-31-94   6:22a
+CONFIG   SYS         1,001 12-20-26   1:02p
+AUTOEXEC BAT         1,659 12-20-26   1:03p
+DRIVERS      <DIR>         07-26-26  11:11a
+DOSBENCH     <DIR>         12-15-26   8:02a
+CKPRO        <DIR>         12-20-26   8:48a
+DRHARD9E     <DIR>         12-16-26   9:40a
+SYSTEM~1     <DIR>         12-18-26   6:14p
+MTCP         <DIR>         12-20-26  11:01a
+LOGS         <DIR>         12-20-26   1:52p
+SCRIPTS      <DIR>         12-20-26   2:01p
+       15 file(s)        145,566 bytes
+
+Directory of C:\CKPRO
+
+.            <DIR>         12-20-26   8:48a
+..           <DIR>         12-20-26   8:48a
+README   TXT        11,027 12-10-93   1:11a
+PCSCAN   EXE        34,598 12-10-93   1:11a
+LPT$VPN  024        78,569 12-10-93   1:11a
+SYSINFO  EXE       193,786 12-10-93   1:11a
+SYSINFO  OVL       374,157 12-10-93   1:11a
+SYSINFO  RES        31,982 12-10-93   1:11a
+SYSINFO  HLP        29,213 12-10-93   1:11a
+CKINFO   EXE       112,696 12-10-93   1:11a
+CERTIFY  BAT         1,116 12-10-93   1:11a
+BURNIN   BAT         1,098 12-10-93   1:11a
+SYSTEST  EXE       355,434 12-10-93   1:11a
+SYSTEST  OVL       150,608 12-10-93   1:11a
+SYSTEST  RES        23,997 12-10-93   1:11a
+CKTEST   HLP        52,070 12-10-93   1:11a
+CKTEST   EXE       113,518 12-10-93   1:11a
+8086_8   PRF           366 12-10-93   1:11a
+8088_10  PRF           366 12-10-93   1:11a
+EPSON    PRF           357 12-10-93   1:11a
+286_12C  PRF           368 12-10-93   1:11a
+286_12   PRF           508 12-10-93   1:11a
+286_16   PRF           513 12-10-93   1:11a
+386_16   PRF           513 12-10-93   1:11a
+386_LAP  PRF           515 12-10-93   1:11a
+PS2_80   PRF           518 12-10-93   1:11a
+386_25   PRF           659 12-10-93   1:11a
+HD_CACHE PRF           659 12-10-93   1:11a
+RAPIDCAD PRF           679 12-10-93   1:11a
+386_40   PRF           676 12-10-93   1:11a
+486_33   PRF           508 12-10-93   1:11a
+486_50   PRF           508 12-10-93   1:11a
+AT_FRONT PCX        15,277 12-10-93   1:11a
+AT_SIDE  PCX         8,490 12-10-93   1:11a
+KEY_101  PCX         3,747 12-10-93   1:11a
+MOUSE    PCX         2,220 12-10-93   1:11a
+EGAVGA   BGI         5,554 12-10-93   1:11a
+CKFF     EXE        11,467 12-10-93   1:11a
+CKHD     EXE       115,408 12-10-93   1:11a
+CKFD     EXE       119,873 12-10-93   1:11a
+CKFDA    EXE       129,850 12-10-93   1:11a
+CKSYS    EXE       134,899 12-10-93   1:11a
+CKMEM    EXE       170,400 12-10-93   1:11a
+CKCOM    EXE       114,508 12-10-93   1:11a
+CKLPT    EXE       111,386 12-10-93   1:11a
+CKVID    EXE       136,973 12-10-93   1:11a
+CKJOY    EXE       111,825 12-10-93   1:11a
+CKLLFMT  EXE        81,316 12-10-93   1:11a
+CKVIEW   EXE        39,522 12-10-93   1:11a
+CKDRIVER EXE        39,422 12-10-93   1:11a
+CKRUN    EXE        13,433 12-10-93   1:11a
+CKCMOS   EXE        19,695 12-10-93   1:11a
+CKSETUP  EXE        29,608 12-10-93   1:11a
+REF      DAT        90,745 12-10-93   1:11a
+DRIVES   DAT        51,712 12-10-93   1:11a
+TECHSUP  DAT           631 12-10-93   1:11a
+HERC     BGI         6,204 12-10-93   1:11a
+CGA      BGI         6,332 12-10-93   1:11a
+CKMOVE   BAT        10,366 12-10-93   1:11a
+CKQUICK  BAT        10,545 12-10-93   1:11a
+CKRESCUE BAT         6,790 12-10-93   1:11a
+RESCUEME TXT         2,886 12-10-93   1:11a
+CKBURNIN BAT         8,732 12-10-93   1:11a
+CKCERT   BAT         7,004 12-10-93   1:11a
+CKPRO    INI            92 12-20-26   8:50a
+       65 file(s)      3,188,494 bytes
+
+Directory of C:\DOS
+
+.            <DIR>         07-26-26  11:06a
+..           <DIR>         07-26-26  11:06a
+ATTRIB   EXE        11,208 05-31-94   6:22a
+CHKDSK   EXE        12,241 05-31-94   6:22a
+COUNTRY  SYS        26,936 05-31-94   6:22a
+COUNTRY  TXT        15,920 05-31-94   6:22a
+DEBUG    EXE        15,718 05-31-94   6:22a
+DOSSETUP INI         3,114 05-31-94   6:22a
+DRVSPACE BIN        66,294 05-31-94   6:22a
+EDIT     COM           413 05-31-94   6:22a
+EXPAND   EXE        16,129 05-31-94   6:22a
+FDISK    EXE        29,336 05-31-94   6:22a
+FORMAT   COM        22,974 05-31-94   6:22a
+KEYB     COM        15,750 05-31-94   6:22a
+KEYBOARD SYS        34,598 05-31-94   6:22a
+MEM      EXE        32,502 05-31-94   6:22a
+NLSFUNC  EXE         7,036 05-31-94   6:22a
+README   TXT        60,646 05-31-94   6:22a
+NETWORKS TXT        17,465 05-31-94   6:22a
+QBASIC   EXE       194,309 05-31-94   6:22a
+REPLACE  EXE        20,274 05-31-94   6:22a
+RESTORE  EXE        38,342 05-31-94   6:22a
+SCANDISK EXE       124,262 05-31-94   6:22a
+SCANDISK INI         6,920 05-31-94   6:22a
+SETUP    EXE        72,842 05-31-94   6:22a
+SYS      COM         9,432 05-31-94   6:22a
+XCOPY    EXE        16,930 05-31-94   6:22a
+DEFRAG   EXE        79,065 05-31-94   6:22a
+DEFRAG   HLP         9,227 05-31-94   6:22a
+EGA      CPI        58,870 05-31-94   6:22a
+EGA2     CPI        58,870 05-31-94   6:22a
+EGA3     CPI        49,090 05-31-94   6:22a
+EMM386   EXE       120,926 05-31-94   6:22a
+ISO      CPI        49,754 05-31-94   6:22a
+KEYBRD2  SYS        31,942 05-31-94   6:22a
+MSCDEX   EXE        25,361 05-31-94   6:22a
+ANSI     SYS         9,065 05-31-94   6:22a
+APPEND   EXE        10,774 05-31-94   6:22a
+CHKSTATE SYS        41,600 05-31-94   6:22a
+CHOICE   COM         1,754 05-31-94   6:22a
+DBLWIN   HLP         8,444 05-31-94   6:22a
+DELTREE  EXE        11,111 05-31-94   6:22a
+DISKCOMP COM        10,748 05-31-94   6:22a
+DISKCOPY COM        13,335 05-31-94   6:22a
+DISPLAY  SYS        15,789 05-31-94   6:22a
+DOSHELP  HLP         5,877 05-31-94   6:22a
+DOSKEY   COM         5,861 05-31-94   6:22a
+DRVSPACE EXE       181,840 05-31-94   6:22a
+DRVSPACE HLP        91,957 05-31-94   6:22a
+DRVSPACE INF         2,664 05-31-94   6:22a
+DRVSPACE SYS        22,996 05-31-94   6:22a
+DRVSPACE TXT        41,512 05-31-94   6:22a
+MSD      EXE       165,864 05-31-94   6:22a
+VFINTD   386         5,295 05-31-94   6:22a
+DRIVER   SYS         5,406 05-31-94   6:22a
+EDIT     HLP        17,898 05-31-94   6:22a
+FASTHELP EXE        11,481 05-31-94   6:22a
+FASTOPEN EXE        12,082 05-31-94   6:22a
+FC       EXE        18,650 05-31-94   6:22a
+FIND     EXE         6,770 05-31-94   6:22a
+GRAPHICS COM        19,742 05-31-94   6:22a
+GRAPHICS PRO        21,232 05-31-94   6:22a
+HELP     COM           413 05-31-94   6:22a
+HELP     HLP       299,832 05-31-94   6:22a
+HIMEM    SYS        29,136 05-31-94   6:22a
+INTERLNK EXE        17,197 05-31-94   6:22a
+INTERSVR EXE        37,426 05-31-94   6:22a
+LABEL    EXE         9,390 05-31-94   6:22a
+LOADFIX  COM         1,131 05-31-94   6:22a
+MEMMAKER EXE       119,557 05-31-94   6:22a
+MEMMAKER HLP        17,237 05-31-94   6:22a
+MEMMAKER INF         2,911 05-31-94   6:22a
+MODE     COM        23,569 05-31-94   6:22a
+MONOUMB  386         8,783 05-31-94   6:22a
+MORE     COM         2,545 05-31-94   6:22a
+MOVE     EXE        18,319 05-31-94   6:22a
+MSBACKUP EXE         5,506 05-31-94   6:22a
+MSBCONFG HLP        45,780 05-31-94   6:22a
+MSBCONFG OVL        47,210 05-31-94   6:22a
+MSTOOLS  DLL        13,872 05-31-94   6:22a
+MWBACKR  DLL       111,392 05-31-94   6:22a
+POWER    EXE         8,052 05-31-94   6:22a
+PRINT    EXE        15,656 05-31-94   6:22a
+QBASIC   HLP       130,881 05-31-94   6:22a
+RAMDRIVE SYS         5,873 05-31-94   6:22a
+SETVER   EXE        12,015 05-31-94   6:22a
+SHARE    EXE        10,912 05-31-94   6:22a
+SIZER    EXE         7,169 05-31-94   6:22a
+SMARTDRV EXE        45,145 05-31-94   6:22a
+SMARTMON EXE        28,672 05-31-94   6:22a
+SMARTMON HLP        10,727 05-31-94   6:22a
+SORT     EXE         6,938 05-31-94   6:22a
+SUBST    EXE        18,526 05-31-94   6:22a
+TREE     COM         6,945 05-31-94   6:22a
+UNFORMAT COM        12,738 05-31-94   6:22a
+MSBACKUP HLP       314,236 05-31-94   6:22a
+MSBACKUP OVL       133,936 05-31-94   6:22a
+MSAV     EXE       172,198 05-31-94   6:22a
+MSAV     HLP        23,891 05-31-94   6:22a
+MSAVHELP OVL        29,828 05-31-94   6:22a
+MSAVIRUS LST        35,520 05-31-94   6:22a
+MSBACKDB OVL        63,994 05-31-94   6:22a
+MSBACKDR OVL        68,074 05-31-94   6:22a
+MSBACKFB OVL        69,530 05-31-94   6:22a
+MSBACKFR OVL        73,706 05-31-94   6:22a
+MWAV     EXE       142,640 05-31-94   6:22a
+MWAV     HLP        24,619 05-31-94   6:22a
+MWAVABSI DLL        54,576 05-31-94   6:22a
+MWAVDLG  DLL        36,368 05-31-94   6:22a
+MWAVDOSL DLL        44,736 05-31-94   6:22a
+MWAVDRVL DLL         7,744 05-31-94   6:22a
+MWAVMGR  DLL        21,712 05-31-94   6:22a
+MWAVSCAN DLL       151,568 05-31-94   6:22a
+MWAVSOS  DLL         7,888 05-31-94   6:22a
+MWAVTSR  EXE        17,328 05-31-94   6:22a
+MWBACKF  DLL        14,560 05-31-94   6:22a
+MWBACKUP EXE       315,632 05-31-94   6:22a
+MWBACKUP HLP       400,880 05-31-94   6:22a
+MWGRAFIC DLL        36,944 05-31-94   6:22a
+MWUNDEL  EXE       130,640 05-31-94   6:22a
+MWUNDEL  HLP        35,741 05-31-94   6:22a
+UNDELETE EXE        26,416 05-31-94   6:22a
+VSAFE    COM        62,576 05-31-94   6:22a
+WNTOOLS  GRP         3,741 05-31-94   6:22a
+COMMAND  COM        54,645 05-31-94   6:22a
+      125 file(s)      5,821,765 bytes
+
+Directory of C:\DOSBENCH
+
+.            <DIR>         12-15-26   8:02a
+..           <DIR>         12-15-26   8:02a
+CHOICE   EXE         5,219 05-08-21   2:53a
+DOSBENCH BAT         3,850 07-09-03   6:00a
+MORE     EXE         6,942 05-08-21   2:53a
+README   TXT         1,987 03-07-24   4:04p
+MARKS        <DIR>         12-15-26   8:02a
+        7 file(s)         17,998 bytes
+
+Directory of C:\DOSBENCH\MARKS
+
+.            <DIR>         12-15-26   8:02a
+..           <DIR>         12-15-26   8:02a
+3DBENCH      <DIR>         12-15-26   8:02a
+3DBENCH2     <DIR>         12-15-26   8:02a
+CACHECHK     <DIR>         12-15-26   8:02a
+CHKCPU       <DIR>         12-15-26   8:02a
+CHRISB       <DIR>         12-15-26   8:02a
+DOOMS        <DIR>         12-15-26   8:02a
+FASTVID      <DIR>         12-15-26   8:02a
+LM60         <DIR>         12-15-26   8:02a
+MTRRLFBE     <DIR>         12-15-26   8:02a
+PCPBENCH     <DIR>         12-15-26   8:02a
+QUAKES       <DIR>         12-15-26   8:02a
+SI8          <DIR>         12-15-26   8:03a
+SPEEDSYS     <DIR>         12-15-26   8:03a
+TOPBENCH     <DIR>         12-15-26   8:03a
+       16 file(s)              0 bytes
+
+Directory of C:\DOSBENCH\MARKS\3DBENCH
+
+.            <DIR>         12-15-26   8:02a
+..           <DIR>         12-15-26   8:02a
+3DBENCH  EXE        54,036 05-08-21   2:53a
+3DBENCH  HED         1,634 05-08-21   2:53a
+3DBENCH  PAL         1,792 05-08-21   2:53a
+3DBENCH  PC1        24,914 05-08-21   2:53a
+3DBENCH  PC2         9,422 05-08-21   2:53a
+3DBENCH  SHP         9,319 05-08-21   2:53a
+3DBENCH  WLD         7,151 05-08-21   2:53a
+        9 file(s)        108,268 bytes
+
+Directory of C:\DOSBENCH\MARKS\3DBENCH2
+
+.            <DIR>         12-15-26   8:02a
+..           <DIR>         12-15-26   8:02a
+3DBENCH  HED         1,634 05-08-21   2:53a
+3DBENCH  PAL         1,792 05-08-21   2:53a
+3DBENCH  PC1        23,788 05-08-21   2:53a
+3DBENCH  PC2        12,698 05-08-21   2:53a
+3DBENCH  SHP         9,319 05-08-21   2:53a
+3DBENCH  WLD         7,151 05-08-21   2:53a
+3DBENCH2 EXE       285,248 05-08-21   2:53a
+BENCH    BAT            12 05-08-21   2:53a
+       10 file(s)        341,642 bytes
+
+Directory of C:\DOSBENCH\MARKS\CACHECHK
+
+.            <DIR>         12-15-26   8:02a
+..           <DIR>         12-15-26   8:02a
+CACHECHK DOC        17,558 05-08-21   2:53a
+CACHECHK EXE        23,011 05-08-21   2:53a
+CACHECTL EXE         7,132 05-08-21   2:53a
+        5 file(s)         47,701 bytes
+
+Directory of C:\DOSBENCH\MARKS\CHKCPU
+
+.            <DIR>         12-15-26   8:02a
+..           <DIR>         12-15-26   8:02a
+CHKCPU   BAT           411 02-02-23   8:27a
+CHKCPU   EXE        60,768 02-02-23   8:27a
+CHKCPU   TXT        53,532 02-02-23   8:27a
+REPORT   BAT         1,650 12-12-22   8:27a
+REPORT   TXT           843 12-12-22   8:27a
+        7 file(s)        117,204 bytes
+
+Directory of C:\DOSBENCH\MARKS\CHRISB
+
+.            <DIR>         12-15-26   8:02a
+..           <DIR>         12-15-26   8:02a
+BENCH    EXE        92,191 05-08-21   2:53a
+CWSDPMI  EXE        25,920 05-08-21   2:53a
+HTOR     3DR        31,032 05-08-21   2:53a
+SVGABNCH EXE       156,987 05-08-21   2:53a
+        6 file(s)        306,130 bytes
+
+Directory of C:\DOSBENCH\MARKS\DOOMS
+
+.            <DIR>         12-15-26   8:02a
+..           <DIR>         12-15-26   8:02a
+DEFAULT  CFG           772 05-08-21   2:53a
+DM       DOC         6,397 05-08-21   2:53a
+DM       EXE        33,640 05-08-21   2:53a
+DOOM     EXE       709,905 05-08-21   2:53a
+DOOM1    WAD     4,196,020 05-08-21   2:53a
+DOOMFPS1 C           1,090 09-19-23   4:35p
+DOOMFPS1 EXE        32,078 09-19-23   4:35p
+DOOMFPS2 C           2,307 09-19-23   4:34p
+DOOMFPS2 COM         1,748 09-19-23   4:35p
+DWANGO   EXE        65,021 05-08-21   2:53a
+DWANGO   STR         2,536 05-08-21   2:53a
+HELPME   TXT         4,690 05-08-21   2:53a
+IPXSETUP EXE        18,051 05-08-21   2:53a
+MAKEFILE               421 09-19-23   4:33p
+MAX      CFG           772 05-08-21   2:53a
+MIN      CFG           805 05-08-21   2:53a
+MODEM    CFG            67 05-08-21   2:53a
+MODEM    NUM            67 05-08-21   2:53a
+MODEM    STR         3,405 05-08-21   2:53a
+ORDER    FRM         4,617 05-08-21   2:53a
+README   TXT           389 11-29-23  11:24p
+SERSETUP EXE        20,257 05-08-21   2:53a
+SETUP    EXE        45,884 05-08-21   2:53a
+       25 file(s)      5,150,939 bytes
+
+Directory of C:\DOSBENCH\MARKS\FASTVID
+
+.            <DIR>         12-15-26   8:02a
+..           <DIR>         12-15-26   8:02a
+DOS4GW   EXE       208,164 05-08-21   2:53a
+FASTVID  EXE        46,378 05-08-21   2:53a
+FINDLFB  EXE        63,434 05-08-21   2:53a
+        5 file(s)        317,976 bytes
+
+Directory of C:\DOSBENCH\MARKS\LM60
+
+.            <DIR>         12-15-26   8:02a
+..           <DIR>         12-15-26   8:02a
+LM60     EXE        43,518 05-08-21   2:53a
+        3 file(s)         43,518 bytes
+
+Directory of C:\DOSBENCH\MARKS\MTRRLFBE
+
+.            <DIR>         12-15-26   8:02a
+..           <DIR>         12-15-26   8:02a
+CWSDPMI  EXE        20,125 05-08-21   2:53a
+CWSDPR0  EXE        19,335 05-08-21   2:53a
+CWSDSTUB EXE        21,504 05-08-21   2:53a
+CWSPARAM EXE        13,124 05-08-21   2:53a
+MTRRLFBE EXE        55,252 05-08-21   2:53a
+        7 file(s)        129,340 bytes
+
+Directory of C:\DOSBENCH\MARKS\PCPBENCH
+
+.            <DIR>         12-15-26   8:02a
+..           <DIR>         12-15-26   8:02a
+DOS4GW   EXE       265,396 05-08-21   2:53a
+PCPBENCH DAT       411,402 05-08-21   2:53a
+PCPBENCH EXE       111,814 05-08-21   2:53a
+        5 file(s)        788,612 bytes
+
+Directory of C:\DOSBENCH\MARKS\QUAKES
+
+.            <DIR>         12-15-26   8:02a
+..           <DIR>         12-15-26   8:02a
+CWSDPMI  EXE        25,920 05-08-21   2:53a
+GENVXD   DLL        17,408 05-08-21   2:53a
+MGENVXD  VXD         9,883 05-08-21   2:53a
+PDIPX    COM        26,511 05-08-21   2:53a
+QUAKE    EXE       404,480 05-08-21   2:53a
+QUAKEUDP DLL        32,256 05-08-21   2:53a
+ID1          <DIR>         12-15-26   8:02a
+        9 file(s)        516,458 bytes
+
+Directory of C:\DOSBENCH\MARKS\QUAKES\ID1
+
+.            <DIR>         12-15-26   8:02a
+..           <DIR>         12-15-26   8:02a
+CONFIG   CFG         1,769 07-12-03  12:50a
+MODE0    CFG         1,810 05-08-21   2:53a
+MODE10   CFG         1,811 05-08-21   2:53a
+MODE12   CFG         1,811 05-08-21   2:53a
+PAK0     PAK    18,689,235 05-08-21   2:53a
+        7 file(s)     18,696,436 bytes
+
+Directory of C:\DOSBENCH\MARKS\SI8
+
+.            <DIR>         12-15-26   8:03a
+..           <DIR>         12-15-26   8:03a
+NLIB200  RTL       200,650 05-08-21   2:53a
+SYMCFG   BIN           643 05-08-21   2:53a
+SYSINFO  EXE        96,604 05-08-21   2:53a
+        5 file(s)        297,897 bytes
+
+Directory of C:\DOSBENCH\MARKS\SPEEDSYS
+
+.            <DIR>         12-15-26   8:03a
+..           <DIR>         12-15-26   8:03a
+SPEEDSYS EXE        97,767 05-08-21   2:53a
+SPEEDSYS HIS        16,291 05-08-21   2:53a
+THUMBS   DB         44,032 05-08-21   2:53a
+        5 file(s)        158,090 bytes
+
+Directory of C:\DOSBENCH\MARKS\TOPBENCH
+
+.            <DIR>         12-15-26   8:03a
+..           <DIR>         12-15-26   8:03a
+DATABASE INI        90,091 05-08-21   2:53a
+TOPBENCH EXE        86,248 05-08-21   2:53a
+        4 file(s)        176,339 bytes
+
+Directory of C:\DRHARD9E
+
+.            <DIR>         12-16-26   9:41a
+..           <DIR>         12-16-26   9:41a
+BENCHCMP DAT         5,449 10-29-03   2:25p
+DRHARD   EXE       730,992 10-29-03   3:10p
+DRHARD   ICO           766 11-10-96   7:24p
+DRHARD   INI        12,607 10-29-03   2:25p
+DRHARD   WAV         4,878 01-23-96   8:07p
+DRHARDE  DAT       148,091 07-17-02   3:42p
+DRHARDE2 DAT       255,307 10-29-03   4:14p
+DRHARDE3 DAT       162,204 10-28-03   9:46p
+DRINTERN DAT             0 12-16-26   9:46a
+FILE_ID  DIZ           388 10-29-03   2:26p
+INSTALL  BAT         4,579 05-18-98   2:10p
+LICENCE  TXT         5,158 07-17-02   3:46p
+ORDER    TXT           316 07-04-02   3:43p
+PROBLEMS TXT         7,394 10-29-03   2:30p
+README   TXT         7,034 10-29-03   2:36p
+VENDOR   TXT         2,342 10-29-03   2:36p
+WHATSNEW TXT         5,960 10-29-03   4:00p
+       19 file(s)      1,353,465 bytes
+
+Directory of C:\DRIVERS
+
+.            <DIR>         07-26-26  11:11a
+..           <DIR>         07-26-26  11:11a
+OAKCDROM SYS        41,302 05-04-99   5:33a
+CTMOUSE  EXE         5,829 04-08-23   7:45p
+NICS         <DIR>         12-20-26  12:15p
+        5 file(s)         47,131 bytes
+
+Directory of C:\DRIVERS\NICS
+
+.            <DIR>         12-20-26  12:15p
+..           <DIR>         12-20-26  12:15p
+NE2000   COM         5,571 11-22-93  12:08p
+        3 file(s)          5,571 bytes
+
+Directory of C:\LOGS
+
+.            <DIR>         12-20-26   1:52p
+..           <DIR>         12-20-26   1:52p
+FSLOGS       <DIR>         12-20-26   1:53p
+        3 file(s)              0 bytes
+
+Directory of C:\LOGS\FSLOGS
+
+.            <DIR>         12-20-26   1:53p
+..           <DIR>         12-20-26   1:53p
+12202026 TXT             0 12-20-26   2:09p
+        3 file(s)              0 bytes
+
+Directory of C:\MTCP
+
+.            <DIR>         12-20-26  11:01a
+..           <DIR>         12-20-26  11:01a
+00_MTCP  TXT         6,036 10-10-26  12:00a
+COPYING  TXT        35,821 10-10-26  12:00a
+CP437    TXT         4,768 10-10-26  12:00a
+CP850    TXT         4,533 10-10-26  12:00a
+DHCP     EXE        41,736 10-10-26  12:00a
+DNSTEST  EXE        46,134 10-10-26  12:00a
+FTP      EXE       108,314 10-10-26  12:00a
+FTPSRV   EXE       118,086 10-10-26  12:00a
+HTGET    EXE        91,550 10-10-26  12:00a
+HTTPSERV EXE       122,098 10-10-26  12:00a
+IRCJR    EXE       100,814 10-10-26  12:00a
+NC       EXE        79,480 10-10-26  12:00a
+ND_CACHE EXE        14,280 10-10-26  12:00a
+NETDRIVE EXE        48,722 10-10-26  12:00a
+NETDRIVE SYS         6,397 10-10-26  12:00a
+PING     EXE        44,500 10-10-26  12:00a
+PKTTOOL  EXE        46,986 10-10-26  12:00a
+SERVICES BAT         2,281 10-10-26  12:00a
+SNTP     EXE        46,558 10-10-26  12:00a
+SPDTEST  EXE        74,056 10-10-26  12:00a
+TELNET   EXE       119,330 10-10-26  12:00a
+SAMPLES      <DIR>         12-20-26  11:01a
+MTCP     CFG           160 12-20-26   1:03p
+       25 file(s)      1,162,640 bytes
+
+Directory of C:\MTCP\SAMPLES
+
+.            <DIR>         12-20-26  11:01a
+..           <DIR>         12-20-26  11:01a
+FTPPASS  TXT           982 10-10-26  12:00a
+SAMPLE   CFG         2,718 10-10-26  12:00a
+        4 file(s)          3,700 bytes
+
+Directory of C:\SCRIPTS
+
+.            <DIR>         12-20-26   2:01p
+..           <DIR>         12-20-26   2:01p
+FSLOG    BAT           185 12-20-26   2:09p
+        3 file(s)            185 bytes
+
+Total files listed:
+      405 file(s)     38,943,065 bytes
+                   2,100,035,584 bytes free

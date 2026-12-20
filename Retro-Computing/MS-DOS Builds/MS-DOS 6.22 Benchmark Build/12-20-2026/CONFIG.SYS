@@ -1,0 +1,28 @@
+REM =========================================================================
+REM MS-DOS 6.22 - Hardware Benchmarking and System Diagnostics
+REM
+REM Configured for virtual and physical hardware deployment
+REM Optional drivers are disabled by defualt for consistent benchmarking
+REM =========================================================================
+
+
+REM Enables DOS version compatibility for older applications
+DEVICE=C:\DOS\SETVER.EXE
+
+REM Loads the extended memory manager (XMS)
+DEVICE=C:\DOS\HIMEM.SYS
+
+REM Loads DOS into the High Memory Area to conserve conventional memory
+DOS=HIGH
+
+REM Sets the maximum number of simultaneously open files
+FILES=30
+
+
+REM --------------------------------------------------------------------------
+
+REM CD-ROM Device Driver (IDE/ATAPI)
+REM Loads the CD-ROM driver and assigns the device identifier MSCD001
+REM DEVICE=C:\DRIVERS\OAKCDROM.SYS /D:MSCD001
+
+REM --------------------------------------------------------------------------
